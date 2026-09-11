@@ -42,9 +42,9 @@ Beyond academics, I contribute to open source, lead technical initiatives throug
 
 # Achievements
 
- - 1620+ LeetCode Rating
+ - 1900+ LeetCode Rating
 
- - Solved 150+ DSA Problems
+ - Solved 200+ DSA Problems
 
  - Top 4% in EROH Ring of Honour by Naukri
 
@@ -89,7 +89,7 @@ Implemented a complete Transformer Language Model using only NumPy.
 
 * Trained on TinyStories dataset
 * Built BPE tokenizer from scratch
-* 8-billion paramater trained and inferenced on local-computing
+* 57M paramater trained and inferenced on local-computing
 * Improved training throughput by 20% via multiprocessing
 
 **Tech Stack**
