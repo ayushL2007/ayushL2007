@@ -3,7 +3,7 @@
 <div align="center">
 
 <a href="https://readme-typing-svg.demolab.com">
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=15&duration=2500&pause=900&color=00E5FF&center=true&vCenter=true&repeat=true&width=700&lines=RL+for+Inverted+Pendulum+Control+%F0%9F%8E%AF;Transformer+LM+from+Scratch+%E2%9A%A1;Custom+RBF+Kernel+SVM+Research+%F0%9F%93%88;Open+Source+Contributor+%F0%9F%9A%80;1620%2B+LeetCode+Rating+%7C+Top+4%25+EROH+%F0%9F%8F%86;CS+Student+%40+IIIT+Kalyani+%F0%9F%8E%93" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=15&duration=2500&pause=900&color=00E5FF&center=true&vCenter=true&repeat=true&width=700&lines=RL+for+Inverted+Pendulum+Control+%F0%9F%8E%AF;Transformer+LM+from+Scratch+%E2%9A%A1;Custom+RBF+Kernel+SVM+Research+%F0%9F%93%88;Open+Source+Contributor+%F0%9F%9A%80;1900%2B+LeetCode+Rating+%7C+Top+4%25+EROH+%F0%9F%8F%86;CS+Student+%40+IIIT+Kalyani+%F0%9F%8E%93" />
 </a>
 
 <br/><br/>
