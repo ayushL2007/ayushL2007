@@ -1,86 +1,163 @@
-<img src="./assets/header.svg" width="100%" alt="Ayush Lahiri — ML Engineer, Open Source Contributor, CSE at IIIT Kalyani"/>
 
 <p align="center">
-  <a href="https://in.linkedin.com/in/ayush-lahiri"><img src="https://img.shields.io/badge/LinkedIn-161b22?style=flat-square&logo=linkedin&logoColor=22d3ee" alt="LinkedIn"/></a>
-  <a href="mailto:ayushlahiri2007@gmail.com"><img src="https://img.shields.io/badge/Email-161b22?style=flat-square&logo=gmail&logoColor=22d3ee" alt="Email"/></a>
-  <a href="https://leetcode.com/u/iam_lucifer/"><img src="https://img.shields.io/badge/LeetCode-161b22?style=flat-square&logo=leetcode&logoColor=22d3ee" alt="LeetCode"/></a>
-  <a href="https://github.com/ayushL2007"><img src="https://img.shields.io/badge/GitHub-161b22?style=flat-square&logo=github&logoColor=22d3ee" alt="GitHub"/></a>
+  <img src="https://raw.githubusercontent.com/ayushL2007/ayushL2007/main/header.svg" width="100%" alt="Ayush Lahiri"/>
 </p>
-
-## ~/about
-
-I'm a Computer Science undergraduate at **IIIT Kalyani**, into **Machine Learning**, **Deep Learning**, **Reinforcement Learning** and **Systems Programming**. I like building models from first principles to understand what's actually happening inside modern AI systems: transformers, autograd engines, kernel methods, RL controllers and Triton GPU kernels.
-
-Outside class I contribute to open source, lead technical initiatives through **GDG IIITK**, and do competitive programming.
-
-## ~/projects
 
 <p align="center">
-  <img src="./assets/card-rl.svg" width="49%" alt="Model-Based RL: inverted pendulum stabilization"/>
-  <img src="./assets/card-transformer.svg" width="49%" alt="Transformer language model from scratch in NumPy"/>
-  <img src="./assets/card-svm.svg" width="49%" alt="Custom RBF kernel SVM for breast cancer detection"/>
-  <img src="./assets/card-autograd.svg" width="49%" alt="Autograd engine from scratch"/>
+  <a href="https://in.linkedin.com/in/ayush-lahiri"><img src="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=22d3ee" /></a>
+  <a href="mailto:ayushlahiri2007@gmail.com"><img src="https://img.shields.io/badge/Email-0d1117?style=for-the-badge&logo=gmail&logoColor=22d3ee" /></a>
+  <a href="https://leetcode.com/u/iam_lucifer/"><img src="https://img.shields.io/badge/LeetCode-0d1117?style=for-the-badge&logo=leetcode&logoColor=22d3ee" /></a>
+  <a href="https://github.com/ayushL2007"><img src="https://img.shields.io/badge/GitHub-0d1117?style=for-the-badge&logo=github&logoColor=22d3ee" /></a>
 </p>
 
-## ~/open-source & leadership
+<p align="center">
+  <i>Machine Learning · Deep Learning · Reinforcement Learning · Systems Programming</i>
+</p>
+
+---
+
+### `01` &nbsp; ABOUT
+
+I'm a Computer Science undergraduate at **IIIT Kalyani**, interested in building intelligent systems and understanding the engineering behind them.
+
+My approach to learning is simple: **build from first principles**.
+
+Rather than treating machine learning frameworks as black boxes, I enjoy exploring what happens underneath — implementing transformer architectures, automatic differentiation engines, kernel methods, reinforcement learning controllers, and GPU kernels.
+
+Beyond engineering, I contribute to open source, lead technical initiatives through **Google Developer Group IIIT Kalyani**, and participate in competitive programming.
+
+---
+
+### `02` &nbsp; SELECTED PROJECTS
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/ayushL2007/ayushL2007/main/card-rl.svg" width="49%" alt="Model-Based Reinforcement Learning"/>
+  <img src="https://raw.githubusercontent.com/ayushL2007/ayushL2007/main/card-transformer.svg" width="49%" alt="Transformer from Scratch"/>
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/ayushL2007/ayushL2007/main/card-svm.svg" width="49%" alt="Custom RBF Kernel SVM"/>
+  <img src="https://raw.githubusercontent.com/ayushL2007/ayushL2007/main/card-autograd.svg" width="49%" alt="Autograd Engine from Scratch"/>
+</p>
+
+---
+
+### `03` &nbsp; OPEN SOURCE & LEADERSHIP
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-**🌍 Apetre 3.0** — drowsiness detection
+**🌍 Apetre 3.0**
 
-- Built the visual warning system
-- Added the audio alert mechanism
-- ~10 ms response latency
+*Drowsiness Detection System*
+
+- Developed the visual warning system.
+- Implemented the audio alert mechanism.
+- Achieved approximately **10 ms response latency**.
 
 </td>
 <td width="50%" valign="top">
 
-**👥 App Development Lead, GDG IIIT Kalyani**
+**👥 GDG IIIT Kalyani**
 
-- Workshops for 80+ participants
-- Sessions on the Android application lifecycle
-- Organized flagship event WOC, mentored students
+*App Development Lead*
+
+- Conducted workshops for **80+ participants**.
+- Delivered sessions on the Android application lifecycle.
+- Organized flagship event **WOC**.
+- Mentored students in technical development.
 
 </td>
 </tr>
 </table>
 
-## ~/achievements
+---
 
-<img src="./assets/achievements.svg" width="100%" alt="1900+ LeetCode rating, 200+ DSA problems, Top 4% EROH Ring of Honour, Top 4 BotBalls, Finalist Innovate-X, Finalist Code Canvas"/>
-
-## ~/stack
+### `04` &nbsp; ACHIEVEMENTS
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,c,java,cpp,pytorch,tensorflow,git,github,linux,vscode,androidstudio&theme=dark" alt="Tech stack"/>
-  <br/>
-  <img src="https://img.shields.io/badge/NumPy-161b22?style=flat-square&logo=numpy&logoColor=22d3ee"/>
-  <img src="https://img.shields.io/badge/Pandas-161b22?style=flat-square&logo=pandas&logoColor=22d3ee"/>
-  <img src="https://img.shields.io/badge/Triton-161b22?style=flat-square&logoColor=22d3ee"/>
+  <img src="https://raw.githubusercontent.com/ayushL2007/ayushL2007/main/achievements.svg" width="100%" alt="Competitive programming and hackathon achievements"/>
 </p>
 
-<details>
-<summary><b>Coursework & certifications</b></summary>
+---
 
-- Stanford **CS229** — Machine Learning
-- Stanford **CS231N** — Computer Vision
-- MIT **6.086** — Hands-On Deep Learning
-- Data Structures & Algorithms · Machine Learning · Deep Learning · Computer Architecture · Operating Systems
+### `05` &nbsp; TECHNOLOGIES & TOOLS
+
+**Languages**
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,c,cpp,java&theme=dark" alt="Programming languages"/>
+</p>
+
+**Machine Learning & Data Science**
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow&theme=dark" alt="ML frameworks"/>
+  <br/><br/>
+  <img src="https://img.shields.io/badge/NumPy-0d1117?style=flat-square&logo=numpy&logoColor=22d3ee"/>
+  <img src="https://img.shields.io/badge/Pandas-0d1117?style=flat-square&logo=pandas&logoColor=22d3ee"/>
+  <img src="https://img.shields.io/badge/Triton-0d1117?style=flat-square&logoColor=22d3ee"/>
+</p>
+
+**Development Environment**
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=git,github,linux,vscode,androidstudio&theme=dark" alt="Development tools"/>
+</p>
+
+---
+
+### `06` &nbsp; COURSEWORK & LEARNING
+
+<details>
+<summary><b>Academic coursework and certifications</b></summary>
+
+<br/>
+
+| Course | Institution |
+|:---|:---|
+| CS229 — Machine Learning | Stanford University |
+| CS231N — Computer Vision | Stanford University |
+| 6.086 — Hands-On Deep Learning | MIT |
+
+**Core Computer Science Subjects**
+
+- Data Structures & Algorithms
+- Machine Learning
+- Deep Learning
+- Computer Architecture
+- Operating Systems
 
 </details>
 
-## ~/now
+---
 
-- Building efficient Transformer architectures from scratch
-- Exploring Triton kernel optimization
-- Reinforcement Learning for control systems
-- Advanced ML theory and kernel methods
-- Competitive programming
+### `07` &nbsp; CURRENTLY EXPLORING
+
+```yaml
+research_and_development:
+  - Efficient Transformer architectures from scratch
+  - Triton GPU kernel optimization
+  - Reinforcement Learning for control systems
+  - Advanced ML theory and kernel methods
+  - Competitive programming
+```
+
+---
+
+### `08` &nbsp; GITHUB STATISTICS
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=ayushL2007&theme=tokyonight&hide_border=true&background=0d1117" alt="GitHub streak"/>
+  <img src="https://streak-stats.demolab.com?user=ayushL2007&theme=tokyonight&hide_border=true&background=0d1117&ring=22d3ee&fire=22d3ee&currStreakLabel=22d3ee" width="85%" alt="GitHub contribution streak"/>
 </p>
 
-<img src="./assets/footer.svg" width="100%" alt=""/>
+---
+
+<p align="center">
+  <i>Curiosity drives the experiments. First principles drive the engineering.</i>
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/ayushL2007/ayushL2007/main/footer.svg" width="100%" alt=""/>
+</p>
